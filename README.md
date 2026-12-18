@@ -1,16 +1,21 @@
-## Hi there 👋
+# OmniSeen
 
-<!--
-**OmniSeen/OmniSeen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Nothing stays unseen.**
 
-Here are some ideas to get you started:
+I look for security vulnerabilities in open-source software and explain them in plain words.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## How I work
+
+- I only test on my own installations, never on systems I don't own or am not authorised to test.
+- I report every vulnerability privately to the maintainers first, and publish nothing before a fix is released and the team agrees.
+- Every report comes with a proof of concept that I reproduce several times in my own lab.
+- I use AI-assisted tools to read code faster. Every finding is reproduced in my lab before I report it.
+
+## Disclosures
+
+_Coming soon._
+
+## Contact
+
+- X: [@OmniSeen](https://x.com/OmniSeen)
+- Security reports and maintainers: omniseenoff@gmail.com
