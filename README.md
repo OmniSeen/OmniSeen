@@ -2,8 +2,7 @@
 
 **Nothing stays unseen.**
 
-I look for security vulnerabilities in open-source software and explain them in plain words.
-
+I look for security vulnerabilities in open-source software.
 ## How I work
 
 - I only test on my own installations, never on systems I don't own or am not authorised to test.
