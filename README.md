@@ -18,3 +18,7 @@ _Coming soon._
 
 - X: [@OmniSeen](https://x.com/OmniSeen)
 - Security reports and maintainers: omniseenoff@gmail.com
+
+## Privacy
+
+OmniSeen has no customers and no user accounts, and does not track visitors to this page. If you email me, I use your address and message only to reply and to handle vulnerability reports. To have them deleted, write to omniseenoff@gmail.com.
